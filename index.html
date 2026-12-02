@@ -3,19 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Md. Tahsin Islam Molla (Turag) | Engineering Product Manager at Priyo</title>
-  <meta name="description" content="Md. Tahsin Islam Molla (Turag) is a Product Manager / Engineering Product Manager at Priyo in Dhaka, working on PriyoPay and iPay. Previously Business Analyst at TechnoNext (US-Bangla Group).">
+  <title>Md. Tahsin Islam Molla (Turag) | Product Manager at Priyo &amp; iPay</title>
+  <meta name="description" content="Md. Tahsin Islam Molla (Turag) is a Product Manager at Priyo and iPay in Dhaka, working on PriyoPay and iPay. Previously Business Analyst Engineer at TechnoNext (US-Bangla Group).">
   <link rel="canonical" href="https://tahsinturag.github.io/Tahsin_Islam_Molla/">
 
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="Md. Tahsin Islam Molla | Engineering Product Manager at Priyo">
+  <meta property="og:title" content="Md. Tahsin Islam Molla | Product Manager at Priyo &amp; iPay">
   <meta property="og:description" content="Product Manager working on PriyoPay and iPay. Based in Dhaka, Bangladesh.">
   <meta property="og:url" content="https://tahsinturag.github.io/Tahsin_Islam_Molla/">
   <meta property="og:image" content="https://tahsinturag.github.io/Tahsin_Islam_Molla/images/md-tahsin-islam-molla.jpg">
-  <meta property="og:image:alt" content="Md. Tahsin Islam Molla (Turag), Engineering Product Manager at Priyo">
+  <meta property="og:image:alt" content="Md. Tahsin Islam Molla (Turag), Product Manager at Priyo and iPay">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="images/favicon.png">
-  <link rel="apple-touch-icon" href="images/favicon.png">
 
   <script type="application/ld+json">
   {
@@ -23,12 +21,16 @@
     "@type": "Person",
     "name": "Md. Tahsin Islam Molla",
     "alternateName": ["Tahsin Islam Molla", "Md Tahsin Islam Molla", "Tahsin Turag", "Turag"],
-    "jobTitle": "Product Manager / Engineering Product Manager",
-    "worksFor": { "@type": "Organization", "name": "Priyo" },
+    "jobTitle": "Product Manager",
+    "worksFor": [
+      { "@type": "Organization", "name": "Priyo", "url": "https://www.priyo.com/" },
+      { "@type": "Organization", "name": "iPay Systems Ltd", "url": "https://www.ipay.com.bd/" }
+    ],
     "image": "https://tahsinturag.github.io/Tahsin_Islam_Molla/images/md-tahsin-islam-molla.jpg",
     "url": "https://tahsinturag.github.io/Tahsin_Islam_Molla/",
     "email": "mailto:tahsinturag10@gmail.com",
     "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
+    "knowsAbout": ["Product management", "Fintech", "Business analysis", "Cybersecurity", "SIEM", "MITRE ATT&CK", "Machine learning"],
     "alumniOf": [
       { "@type": "CollegeOrUniversity", "name": "University of Dhaka" },
       { "@type": "CollegeOrUniversity", "name": "Ahsanullah University of Science and Technology" }
@@ -151,13 +153,9 @@
     .btn-plain { color: var(--accent); }
 
     .portrait { position: relative; justify-self: center; width: min(100%, 380px); aspect-ratio: 1 / 1; }
-    .portrait::before {
-      content: ""; position: absolute; inset: 7% -6% -6% 7%;
-      border-radius: 50%; background: var(--accent);
-    }
     .portrait img {
       position: relative; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 20%;
-      border-radius: 50%; border: 6px solid var(--paper);
+      border-radius: 50%; border: 1px solid var(--line);
     }
 
     .facts {
@@ -205,9 +203,10 @@
     .role-dates { font-weight: 500; font-variant-numeric: tabular-nums; }
     .logo {
       width: 56px; height: 56px; border-radius: 12px; background: #fff; border: 1px solid var(--line);
-      display: grid; place-items: center; padding: 8px; overflow: hidden;
+      display: grid; place-items: center; padding: 0; overflow: hidden;
     }
-    .logo img { max-height: 100%; width: auto; object-fit: contain; }
+    .logo img { width: 100%; height: 100%; object-fit: cover; }
+    .logo-pair { display: flex; gap: 8px; }
     .logo-text { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 800; font-size: 20px; padding: 0; }
     .role h3 { font-size: 22px; letter-spacing: -0.015em; line-height: 1.25; margin: 0; }
     .role .org { color: var(--muted); margin: 4px 0 14px; }
@@ -232,6 +231,16 @@
     .row .go { font-weight: 600; color: var(--accent); text-decoration: none; white-space: nowrap; }
     .row .go:hover { text-decoration: underline; }
     .stack { margin-top: 8px; font-size: 14px; color: var(--muted); }
+    .row .status { font-size: 14px; font-weight: 600; color: var(--now); white-space: nowrap; }
+    .research-note {
+      margin-top: 28px; padding: 22px 26px; border-left: 4px solid var(--accent);
+      background: var(--mint); border-radius: 0 16px 16px 0; max-width: 860px;
+    }
+    .research-note h3 { margin: 0 0 8px; font-size: 18px; letter-spacing: -0.01em; }
+    .research-note dl { display: grid; grid-template-columns: 120px 1fr; gap: 6px 16px; margin: 0; }
+    .research-note dt { color: var(--muted); }
+    .research-note dd { margin: 0; }
+    .research-note a { color: var(--accent); font-weight: 600; }
 
     /* ---------- Skills ---------- */
     .skills { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
@@ -301,6 +310,8 @@
       .route li::before { top: 4px; left: -10px; }
       .skills { grid-template-columns: 1fr; }
       .channels li { grid-template-columns: 1fr; gap: 0; }
+      .research-note dl { grid-template-columns: 1fr; gap: 0; }
+      .research-note dd { margin-bottom: 8px; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -344,12 +355,12 @@
     <section class="hero" id="top">
       <div class="hero-grid">
         <div>
-          <p class="now-line"><span class="now-dot" aria-hidden="true"></span>Now at Priyo, working on PriyoPay and iPay</p>
+          <p class="now-line"><span class="now-dot" aria-hidden="true"></span>Now at Priyo and iPay, working on digital payments</p>
           <h1>Md. Tahsin Islam Molla <span>Product Manager</span></h1>
           <p class="hero-bio">
-            I'm an Engineering Product Manager in Dhaka. I take product ideas from requirement to release:
+            I'm a Product Manager in Dhaka. I take product ideas from requirement to release:
             shaping what to build with business teams, and working with engineering and design to ship it.
-            Before Priyo, I worked as a Business Analyst on ERP and OTA platforms at TechnoNext (US-Bangla Group).
+            Before Priyo and iPay, I worked as a Business Analyst Engineer on ERP and OTA platforms at TechnoNext (US-Bangla Group).
           </p>
           <div class="actions">
             <a class="btn btn-solid" href="mailto:tahsinturag10@gmail.com">Email me</a>
@@ -358,7 +369,7 @@
         </div>
         <figure class="portrait" style="margin:0">
           <img src="images/md-tahsin-islam-molla.jpg"
-               alt="Md. Tahsin Islam Molla (Turag), Engineering Product Manager at Priyo"
+               alt="Md. Tahsin Islam Molla (Turag), Product Manager at Priyo and iPay"
                width="900" height="900">
         </figure>
       </div>
@@ -382,9 +393,9 @@
         <li style="--i:1"><span class="when">2023</span><span class="what">Campus Ambassador and Sub-Executive</span><span class="where">Programming Hero, AUST PIC</span></li>
         <li style="--i:2"><span class="when">Oct 2023</span><span class="what">Research Associate</span><span class="where">SystemSage Solutions</span></li>
         <li style="--i:3"><span class="when">Jul 2024</span><span class="what">Client Operations and Business Executive</span><span class="where">Ostad</span></li>
-        <li style="--i:4"><span class="when">Oct 2024</span><span class="what">Software Engineer Intern</span><span class="where">SQUARE Health</span></li>
-        <li style="--i:5"><span class="when">Sep 2025</span><span class="what">Business Analyst</span><span class="where">TechnoNext, US-Bangla Group</span></li>
-        <li style="--i:6" class="current"><span class="when">2026, now</span><span class="what">Product Manager</span><span class="where">Priyo</span></li>
+        <li style="--i:4"><span class="when">Oct 2024</span><span class="what">Software Engineer</span><span class="where">SQUARE Health</span></li>
+        <li style="--i:5"><span class="when">Sep 2025</span><span class="what">Business Analyst Engineer</span><span class="where">TechnoNext, US-Bangla Group</span></li>
+        <li style="--i:6" class="current"><span class="when">2026, now</span><span class="what">Product Manager</span><span class="where">Priyo and iPay</span></li>
       </ol>
     </section>
 
@@ -397,12 +408,15 @@
       <ol class="roles">
         <li class="role">
           <div class="role-side">
-            <span class="logo logo-text" aria-hidden="true">P</span>
+            <span class="logo-pair">
+              <span class="logo"><img src="images/priyo-logo.png" alt="Priyo logo"></span>
+              <span class="logo"><img src="images/ipay-logo.png" alt="iPay logo"></span>
+            </span>
             <span class="role-dates">2026 – Present</span>
           </div>
           <div>
-            <h3>Product Manager / Engineering Product Manager <span class="badge-now">Current</span></h3>
-            <p class="org">Priyo · Dhaka</p>
+            <h3>Product Manager <span class="badge-now">Current</span></h3>
+            <p class="org">Priyo &amp; iPay · Dhaka</p>
             <ul>
               <li>Work on PriyoPay, Priyo's product for USD accounts, cards and cross-border payments, and iPay, a Bangladesh Bank licensed digital wallet.</li>
               <li>Turn business, user and compliance needs into clear requirements, priorities and release plans.</li>
@@ -412,11 +426,11 @@
         </li>
         <li class="role">
           <div class="role-side">
-            <span class="logo"><img src="images/technonext-logo.png" alt="TechnoNext logo"></span>
+            <span class="logo"><img src="images/technonext-tile.png" alt="TechnoNext logo"></span>
             <span class="role-dates">Sep 2025 – Mar 2026</span>
           </div>
           <div>
-            <h3>Business Analyst</h3>
+            <h3>Business Analyst Engineer</h3>
             <p class="org">TechnoNext, US-Bangla Group · Dhaka</p>
             <ul>
               <li>Translated business requirements into SRS, RTM and functional documentation for an ERP and 5 OTA platforms across B2B and B2C channels.</li>
@@ -427,7 +441,7 @@
         </li>
         <li class="role">
           <div class="role-side">
-            <span class="logo"><img src="images/ostad-logo.png" alt="Ostad logo"></span>
+            <span class="logo"><img src="images/ostad-tile.png" alt="Ostad logo"></span>
             <span class="role-dates">Jul 2024 – Aug 2025</span>
           </div>
           <div>
@@ -442,11 +456,11 @@
         </li>
         <li class="role">
           <div class="role-side">
-            <span class="logo"><img src="images/square-logo.png" alt="SQUARE Health logo"></span>
+            <span class="logo"><img src="images/square-tile.png" alt="SQUARE Health logo"></span>
             <span class="role-dates">Oct 2024 – Dec 2024</span>
           </div>
           <div>
-            <h3>Software Engineer Intern</h3>
+            <h3>Software Engineer</h3>
             <p class="org">SQUARE Health Ltd · Dhaka</p>
             <ul>
               <li>Built features for a health-tech platform serving SQUARE Group's healthcare division, with hands-on exposure to production software delivery.</li>
@@ -455,7 +469,7 @@
         </li>
         <li class="role">
           <div class="role-side">
-            <span class="logo logo-text" aria-hidden="true">S</span>
+            <span class="logo"><img src="images/systemsage-tile.png" alt="SystemSage logo"></span>
             <span class="role-dates">Oct 2023 – Present</span>
           </div>
           <div>
@@ -532,9 +546,17 @@
     <section class="block" id="research" aria-labelledby="res-title">
       <div class="block-head">
         <h2 id="res-title">Research</h2>
-        <p>Peer-reviewed IEEE publications.</p>
+        <p>Ongoing work in security analytics, and two peer-reviewed IEEE publications.</p>
       </div>
       <ul class="rows">
+        <li class="row">
+          <span class="meta">Ongoing</span>
+          <div>
+            <h3>Detecting APT28 Activities Using an Open-Source SIEM in an Enterprise Network, Based on MITRE ATT&amp;CK</h3>
+            <p>Detecting the tactics and techniques of the APT28 threat group in an enterprise network with an open-source SIEM, with detections mapped to the MITRE ATT&amp;CK framework.</p>
+          </div>
+          <span class="status">In progress</span>
+        </li>
         <li class="row">
           <span class="meta">IEEE, 2025</span>
           <h3>Efficient Exercise Monitoring with Reduced Sensor Usage: A Machine Learning Approach</h3>
@@ -546,6 +568,15 @@
           <a class="go" href="https://ieeexplore.ieee.org/document/11021910" target="_blank" rel="noopener">Read paper</a>
         </li>
       </ul>
+      <aside class="research-note" aria-label="PhD applications">
+        <h3>Seeking a fully funded PhD</h3>
+        <dl>
+          <dt>Interests</dt><dd>Cybersecurity, IoT, machine learning, threat detection, SIEM engineering, MITRE&nbsp;ATT&amp;CK</dd>
+          <dt>Current work</dt><dd>APT28 detection with an open-source SIEM in an enterprise network</dd>
+          <dt>Record</dt><dd>M.Sc. CSE, University of Dhaka, CGPA 3.81 / 4.00; 2 IEEE publications</dd>
+          <dt>Contact</dt><dd><a href="mailto:tahsinturag10@gmail.com?subject=PhD%20position">tahsinturag10@gmail.com</a>, CV and research proposal on request</dd>
+        </dl>
+      </aside>
     </section>
 
     <!-- Skills -->
